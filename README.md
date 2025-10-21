@@ -1,16 +1,65 @@
-# todo_app
 
-A new Flutter project.
+#  Список дел (Todo App)
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+##  Возможности
 
-A few resources to get you started if this is your first Flutter project:
+###  Управление задачами
+- Добавление новых задач
+- Редактирование существующих задач
+- Удаление задач
+- Отметка задач как выполненных
+- 
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+###  Персонализация
+-  Смена шрифтов 
+-  картинки в интерфейсе
+-  Счетчик нажатий
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+###  Система авторизации
+-  вход по имени и email
+-  Локальное сохранение данных пользователя
+-  Возможность выхода из аккаунта
+
+###  Сохранение данных
+- Автоматическое сохранение счетчика
+- Сохранение данных пользователя
+- Сохранение между сессиями приложения
+
+## Установка и запуск
+
+Скачайте и установите Visual Studio Code.
+Установите расширения Flutter и Dart:
+Откройте Marketplace → Найдите Flutter → Нажмите Install.
+
+Скачайте Flutter SDK
+
+Перейдите на официальный сайт Flutter. https://flutter.dev/
+
+Нажмите кнопку Get Started.
+Выберите Windows и скачайте ZIP-архив с SDK.
+
+Разархивируйте архив
+Распакуйте скачанный ZIP-архив в любую папку, например C:\src\flutter.
+Добавьте Flutter в PATH
+
+Откройте Панель управления → Система → Дополнительные параметры системы.
+Нажмите на Переменные среды.
+В разделе Системные переменные найдите переменную Path и нажмите Изменить.
+Добавьте путь к папке flutter\bin.
+
+Установите зависимости
+
+Установите Git for Windows.
+Убедитесь, что у вас установлен PowerShell 5.0+ или командная строка.
+
+### Предварительные требования
+- Flutter SDK (версия 3.0.0 или выше)
+- Android Studio / VS Code
+- Эмулятор или физическое устройство
+
+
+
+### проблеммы которые встретил 
+
+SharedPreferences не импортируется и пришлось обойтись без него  
